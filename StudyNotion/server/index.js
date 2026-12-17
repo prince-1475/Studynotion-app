@@ -17,18 +17,12 @@ const dotenv = require("dotenv");
 
 dotenv.config();
 
-
-
 // Setting up port number
 const PORT = process.env.PORT || 4000;
 
-
-
-
-
 // Connecting to database
 database.connect();
- 
+
 // Middlewares
 app.use(express.json());
 app.use(cookieParser());
