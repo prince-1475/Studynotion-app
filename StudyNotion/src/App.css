@@ -6,6 +6,20 @@ html,
 body {
   overflow-x: hidden;
 }
+.review-swiper {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.review-swiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.review-swiper .swiper-slide {
+  height: auto;
+  box-sizing: border-box;
+}
 
 /* ===== Scrollbar CSS ===== */
 /* Firefox */
