@@ -172,7 +172,7 @@ const Footer = () => {
             })}
           </div>
 
-          <div className="text-center">Made with ❤️ CodeHelp © 2023 Studynotion</div>
+          <div className="text-center">Prince Kachhadiya in CodeHelp © 2026 Course Project Studynotion</div>
         </div>
       </div>
     </div>
